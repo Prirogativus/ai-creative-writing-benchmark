@@ -1,0 +1,47 @@
+VIDEOS_TO_GENERATE = [
+    {
+        "topic": "How to choose your first programming language — and why most advice gets it wrong",
+        "product": "Codecademy Pro",
+        "audience": "complete beginners considering a career in tech, 16–25",
+        "length_seconds": 20,
+        "cta": "free trial link in bio",
+    },
+    {
+        "topic": "The mistakes that kill most junior CS job applications before anyone reads them",
+        "product": "Teal HQ (job application tracker)",
+        "audience": "CS students and bootcamp grads applying for their first role, 20–28",
+        "length_seconds": 30,
+        "cta": "link in bio, free tier available",
+    },
+    {
+        "topic": "What Python's GIL actually is and why threads don't speed up CPU-bound code",
+        "product": "Modal (serverless GPU/CPU compute)",
+        "audience": "Python developers curious about performance, 22–35",
+        "length_seconds": 40,
+        "cta": "link in bio, $30 free credits",
+    },
+]
+
+VIDEOS_TO_GENERATE = [
+    {
+        "topic": "Why your Python app slows down under load and what async actually fixes",
+        "product": "Datadog APM",
+        "audience": "mid-level Python developers, 22–35",
+        "length_seconds": 20,
+        "cta": "free trial link in bio",
+    },
+    {
+        "topic": "The difference between a monolith and microservices — and when microservices make things worse",
+        "product": "Railway.app",
+        "audience": "developers moving from hobby projects to production, 20–32",
+        "length_seconds": 30,
+        "cta": "link in bio, free tier available",
+    },
+    {
+        "topic": "What Python's GIL actually is and why threads don't speed up CPU-bound code",
+        "product": "Modal (serverless GPU/CPU compute)",
+        "audience": "Python developers curious about performance, 22–35",
+        "length_seconds": 40,
+        "cta": "link in bio, $30 free credits",
+    },
+]
